@@ -11,11 +11,11 @@ Capítulos
 2:36 Por que a de graça é mais leve?
 3:29 O segundo andar: o topo de linha
 4:13 A porta trancada: o Mythos
-6:03 E as IAs abertas?
-6:54 Na prática, muda o quê?
-8:01 O porém que ninguém fala
-8:38 Resumindo o prédio
-9:12 Minha opinião
+6:11 E as IAs abertas?
+7:04 Na prática, muda o quê?
+8:11 O porém que ninguém fala
+8:48 Resumindo o prédio
+9:22 Minha opinião
 
 E você, pagaria US$ 100 por mês numa IA? Comenta aí.
 Se inscreve no Astroz pra mais opinião sobre o que tá em alta.
