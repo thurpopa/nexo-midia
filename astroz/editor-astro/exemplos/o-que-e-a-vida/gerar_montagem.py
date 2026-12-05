@@ -192,7 +192,7 @@ img(237.54, "escrita", movimento="punch", zoom=2.0, foco=[0.45, 0.45])
 pal(240.38, "QUEM SEGURA A CANETA É VOCÊ.", 2.4, fade=True, cor="#FF2D95")
 respiro(242.78, [("artemis1-lancamento", 5.0, 10.0), ("terra-iss-6", 4.0, 5.0), ("artemis2-terra", 3.4, 0.0),
                  ("apollo11-terra", 4.0, 1.0), ("terra-iss-5", 3.0, 6.0), ("img:earthrise", 4.4, 0)], "Artemis I · ISS · Apollo — NASA",
-        som="riser")
+        som="riser", nivel=11.0)
 
 # ---------------------------------------------------------------- bloco 8: pergunta final
 img(242.98, "olhar-ceu", movimento="zoom_out")
@@ -215,10 +215,11 @@ config = {
     "gancho": 25.6,
     "musica_db_abaixo": 16.5,
     "musica": [
-        {"arquivo": "midia/musica/deep-meditation_109.mp3", "de": 0, "ate": 61.3, "inicio": 22},
-        {"arquivo": "midia/musica/discover_587.mp3", "ate": 109.72, "inicio": 8},
-        {"arquivo": "midia/musica/echoes_188.mp3", "ate": 154.05, "inicio": 20},
-        {"arquivo": "midia/musica/silent-descent_614.mp3", "ate": 206.0, "inicio": 30},
+        # troca de faixa logo DEPOIS de cada respiro (o respiro toca a faixa do bloco, já cheia)
+        {"arquivo": "midia/musica/deep-meditation_109.mp3", "de": 0, "ate": 61.4, "inicio": 22},
+        {"arquivo": "midia/musica/discover_587.mp3", "ate": 109.8, "inicio": 18},
+        {"arquivo": "midia/musica/echoes_188.mp3", "ate": 154.1, "inicio": 20},
+        {"arquivo": "midia/musica/silent-descent_614.mp3", "ate": 206.06, "inicio": 45},
         {"arquivo": "midia/musica/secret-garden_595.mp3", "ate": "fim", "inicio": 0, "db": -1},
     ],
 }

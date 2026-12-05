@@ -1,0 +1,1306 @@
+{
+ "config": {
+  "gancho": 25.6,
+  "musica_db_abaixo": 16.5,
+  "musica": [
+   {
+    "arquivo": "midia/musica/deep-meditation_109.mp3",
+    "de": 0,
+    "ate": 61.4,
+    "inicio": 22
+   },
+   {
+    "arquivo": "midia/musica/discover_587.mp3",
+    "ate": 109.8,
+    "inicio": 18
+   },
+   {
+    "arquivo": "midia/musica/echoes_188.mp3",
+    "ate": 154.1,
+    "inicio": 20
+   },
+   {
+    "arquivo": "midia/musica/silent-descent_614.mp3",
+    "ate": 206.06,
+    "inicio": 45
+   },
+   {
+    "arquivo": "midia/musica/secret-garden_595.mp3",
+    "ate": "fim",
+    "inicio": 0,
+    "db": -1
+   }
+  ]
+ },
+ "planos": [
+  {
+   "t": 0.0,
+   "tipo": "video",
+   "arquivo": "midia/apollo8_intro.mp4",
+   "inicio": 0,
+   "mudo": false,
+   "pausa": true,
+   "dur": 23.2,
+   "movimento": "parado",
+   "musica": "sai",
+   "volume_db": 0
+  },
+  {
+   "t": 0.0,
+   "tipo": "imagem",
+   "arquivo": "midia/img/bebe.jpg",
+   "movimento": "punch",
+   "zoom": 1.4,
+   "foco": [
+    0.5,
+    0.45
+   ]
+  },
+  {
+   "t": 1.55,
+   "tipo": "imagem",
+   "arquivo": "midia/img/multidao.jpg"
+  },
+  {
+   "t": 2.98,
+   "tipo": "video",
+   "arquivo": "midia/apollo11-astronauta.mp4",
+   "inicio": 0.5,
+   "mudo": true
+  },
+  {
+   "t": 5.6,
+   "tipo": "imagem",
+   "arquivo": "midia/img/piramides.jpg"
+  },
+  {
+   "t": 7.9,
+   "tipo": "imagem",
+   "arquivo": "midia/img/multidao.jpg",
+   "movimento": "punch",
+   "zoom": 1.6,
+   "foco": [
+    0.45,
+    0.55
+   ]
+  },
+  {
+   "t": 10.45,
+   "tipo": "imagem",
+   "arquivo": "midia/img/bebe.jpg",
+   "movimento": "zoom_out"
+  },
+  {
+   "t": 13.3,
+   "tipo": "video",
+   "arquivo": "midia/terra-iss-1.mp4",
+   "inicio": 1.0,
+   "mudo": true
+  },
+  {
+   "t": 16.7,
+   "tipo": "palavra",
+   "texto": "O QUE É ESTAR VIVO?",
+   "dur": 2.2,
+   "fundo": "preto"
+  },
+  {
+   "t": 18.9,
+   "tipo": "video",
+   "arquivo": "midia/artemis2-janela-terra.mp4",
+   "inicio": 0.0,
+   "mudo": true
+  },
+  {
+   "t": 21.0,
+   "tipo": "imagem",
+   "arquivo": "midia/img/olhar-ceu.jpg"
+  },
+  {
+   "t": 23.3,
+   "tipo": "imagem",
+   "arquivo": "midia/img/astro-banner.jpg",
+   "movimento": "zoom_out"
+  },
+  {
+   "t": 25.62,
+   "tipo": "video",
+   "pausa": true,
+   "dur": 2.6,
+   "musica": "sobe",
+   "musica_nivel_db": 9.0,
+   "arquivo": "midia/artemis2-tripulacao-caminhando.mp4",
+   "inicio": 0.2,
+   "mudo": true,
+   "musica_som": "riser"
+  },
+  {
+   "t": 25.62,
+   "tipo": "video",
+   "pausa": true,
+   "dur": 3.6,
+   "musica": "sobe",
+   "musica_nivel_db": 9.0,
+   "arquivo": "midia/saturnv-ignicao.mp4",
+   "inicio": 0.2,
+   "mudo": true
+  },
+  {
+   "t": 25.62,
+   "tipo": "video",
+   "pausa": true,
+   "dur": 3.6,
+   "musica": "sobe",
+   "musica_nivel_db": 9.0,
+   "arquivo": "midia/saturnv-motores.mp4",
+   "inicio": 0.8,
+   "mudo": true
+  },
+  {
+   "t": 25.62,
+   "tipo": "video",
+   "pausa": true,
+   "dur": 6.4,
+   "musica": "sobe",
+   "musica_nivel_db": 9.0,
+   "arquivo": "midia/saturnv-decolagem.mp4",
+   "inicio": 1.0,
+   "mudo": true
+  },
+  {
+   "t": 25.62,
+   "tipo": "video",
+   "pausa": true,
+   "dur": 6.4,
+   "musica": "sobe",
+   "musica_nivel_db": 9.0,
+   "arquivo": "midia/saturnv-subida.mp4",
+   "inicio": 2.5,
+   "mudo": true
+  },
+  {
+   "t": 25.8,
+   "tipo": "imagem",
+   "arquivo": "midia/img/terra.jpg",
+   "movimento": "zoom_out"
+  },
+  {
+   "t": 27.5,
+   "tipo": "imagem",
+   "arquivo": "midia/img/celulas.jpg"
+  },
+  {
+   "t": 29.5,
+   "tipo": "imagem",
+   "arquivo": "midia/img/laboratorio.jpg"
+  },
+  {
+   "t": 32.9,
+   "tipo": "imagem",
+   "arquivo": "midia/img/dna.jpg",
+   "movimento": "punch",
+   "zoom": 1.5
+  },
+  {
+   "t": 35.4,
+   "tipo": "video",
+   "arquivo": "midia/fogo-1.mp4",
+   "inicio": 2.0,
+   "mudo": true
+  },
+  {
+   "t": 39.2,
+   "tipo": "palavra",
+   "texto": "E NÃO TÁ VIVO.",
+   "dur": 1.0,
+   "fundo": "preto"
+  },
+  {
+   "t": 40.18,
+   "tipo": "imagem",
+   "arquivo": "midia/img/virus.jpg"
+  },
+  {
+   "t": 42.4,
+   "tipo": "imagem",
+   "arquivo": "midia/img/mimivirus.jpg",
+   "movimento": "punch",
+   "zoom": 1.5,
+   "foco": [
+    0.5,
+    0.35
+   ]
+  },
+  {
+   "t": 44.3,
+   "tipo": "imagem",
+   "arquivo": "midia/img/bacteria.jpg"
+  },
+  {
+   "t": 46.5,
+   "tipo": "palavra",
+   "texto": "TÁ VIVO?",
+   "dur": 1.0,
+   "fundo": "preto",
+   "cor": "#FF2D95"
+  },
+  {
+   "t": 47.5,
+   "tipo": "imagem",
+   "arquivo": "midia/img/celulas.jpg",
+   "movimento": "punch",
+   "zoom": 1.8,
+   "foco": [
+    0.4,
+    0.5
+   ]
+  },
+  {
+   "t": 48.46,
+   "tipo": "video",
+   "arquivo": "midia/apollo11-lua.mp4",
+   "inicio": 0.5,
+   "mudo": true
+  },
+  {
+   "t": 52.0,
+   "tipo": "video",
+   "arquivo": "midia/terra-iss-3.mp4",
+   "inicio": 2.0,
+   "mudo": true
+  },
+  {
+   "t": 52.96,
+   "tipo": "palavra",
+   "texto": "QUÍMICA QUE MUDA",
+   "dur": 3.4,
+   "fundo": "preto",
+   "fade": true
+  },
+  {
+   "t": 56.88,
+   "tipo": "imagem",
+   "arquivo": "midia/img/olhar-ceu.jpg",
+   "movimento": "punch",
+   "zoom": 1.4,
+   "foco": [
+    0.5,
+    0.35
+   ]
+  },
+  {
+   "t": 58.48,
+   "tipo": "imagem",
+   "arquivo": "midia/img/via-lactea.jpg"
+  },
+  {
+   "t": 60.16,
+   "tipo": "imagem",
+   "arquivo": "midia/img/dna.jpg",
+   "movimento": "zoom_out"
+  },
+  {
+   "t": 61.3,
+   "tipo": "video",
+   "pausa": true,
+   "dur": 5.0,
+   "musica": "sobe",
+   "musica_nivel_db": 9.0,
+   "arquivo": "midia/hubble-orbita.mp4",
+   "inicio": 2.0,
+   "mudo": true
+  },
+  {
+   "t": 61.3,
+   "tipo": "imagem",
+   "pausa": true,
+   "dur": 4.2,
+   "musica": "sobe",
+   "musica_nivel_db": 9.0,
+   "arquivo": "midia/img/nebulosa.jpg"
+  },
+  {
+   "t": 61.3,
+   "tipo": "imagem",
+   "pausa": true,
+   "dur": 4.0,
+   "musica": "sobe",
+   "musica_nivel_db": 9.0,
+   "arquivo": "midia/img/pilares-criacao.jpg"
+  },
+  {
+   "t": 61.3,
+   "tipo": "imagem",
+   "pausa": true,
+   "dur": 4.0,
+   "musica": "sobe",
+   "musica_nivel_db": 9.0,
+   "arquivo": "midia/img/supernova.jpg"
+  },
+  {
+   "t": 61.3,
+   "tipo": "imagem",
+   "pausa": true,
+   "dur": 3.0,
+   "musica": "sobe",
+   "musica_nivel_db": 9.0,
+   "arquivo": "midia/img/via-lactea.jpg"
+  },
+  {
+   "t": 61.3,
+   "tipo": "video",
+   "pausa": true,
+   "dur": 3.6,
+   "musica": "sobe",
+   "musica_nivel_db": 9.0,
+   "arquivo": "midia/sol-1.mp4",
+   "inicio": 1.0,
+   "mudo": true
+  },
+  {
+   "t": 61.54,
+   "tipo": "imagem",
+   "arquivo": "midia/img/celulas.jpg",
+   "movimento": "zoom_out"
+  },
+  {
+   "t": 63.14,
+   "tipo": "imagem",
+   "arquivo": "midia/img/multidao.jpg"
+  },
+  {
+   "t": 65.32,
+   "tipo": "imagem",
+   "arquivo": "midia/img/supernova.jpg",
+   "movimento": "punch",
+   "zoom": 1.4
+  },
+  {
+   "t": 67.9,
+   "tipo": "video",
+   "arquivo": "midia/sol-2.mp4",
+   "inicio": 0.5,
+   "mudo": true
+  },
+  {
+   "t": 71.02,
+   "tipo": "imagem",
+   "arquivo": "midia/img/crianca.jpg"
+  },
+  {
+   "t": 74.74,
+   "tipo": "imagem",
+   "arquivo": "midia/img/celulas.jpg"
+  },
+  {
+   "t": 77.12,
+   "tipo": "imagem",
+   "arquivo": "midia/img/dna.jpg"
+  },
+  {
+   "t": 79.8,
+   "tipo": "palavra",
+   "texto": "VOCÊ AINDA É VOCÊ?",
+   "dur": 1.5,
+   "fundo": "preto"
+  },
+  {
+   "t": 81.34,
+   "tipo": "imagem",
+   "arquivo": "midia/img/abraco.jpg"
+  },
+  {
+   "t": 83.1,
+   "tipo": "imagem",
+   "arquivo": "midia/img/olhar-ceu.jpg",
+   "movimento": "zoom_out"
+  },
+  {
+   "t": 85.95,
+   "tipo": "video",
+   "pausa": true,
+   "dur": 4.0,
+   "musica": "sobe",
+   "musica_nivel_db": 9.0,
+   "arquivo": "midia/oceano-1.mp4",
+   "inicio": 1.0,
+   "mudo": true
+  },
+  {
+   "t": 85.95,
+   "tipo": "video",
+   "pausa": true,
+   "dur": 4.0,
+   "musica": "sobe",
+   "musica_nivel_db": 9.0,
+   "arquivo": "midia/floresta-1.mp4",
+   "inicio": 1.0,
+   "mudo": true
+  },
+  {
+   "t": 85.95,
+   "tipo": "video",
+   "pausa": true,
+   "dur": 3.6,
+   "musica": "sobe",
+   "musica_nivel_db": 9.0,
+   "arquivo": "midia/agua-viva-1.mp4",
+   "inicio": 0.5,
+   "mudo": true
+  },
+  {
+   "t": 85.95,
+   "tipo": "video",
+   "pausa": true,
+   "dur": 4.0,
+   "musica": "sobe",
+   "musica_nivel_db": 9.0,
+   "arquivo": "midia/passaros-1.mp4",
+   "inicio": 2.0,
+   "mudo": true
+  },
+  {
+   "t": 85.95,
+   "tipo": "video",
+   "pausa": true,
+   "dur": 4.4,
+   "musica": "sobe",
+   "musica_nivel_db": 9.0,
+   "arquivo": "midia/tardigrado-1.mp4",
+   "inicio": 1.0,
+   "mudo": true
+  },
+  {
+   "t": 85.95,
+   "tipo": "video",
+   "pausa": true,
+   "dur": 3.0,
+   "musica": "sobe",
+   "musica_nivel_db": 9.0,
+   "arquivo": "midia/tardigrado-2.mp4",
+   "inicio": 3.0,
+   "mudo": true
+  },
+  {
+   "t": 86.14,
+   "tipo": "video",
+   "arquivo": "midia/vulcao-1.mp4",
+   "inicio": 1.0,
+   "mudo": true
+  },
+  {
+   "t": 88.2,
+   "tipo": "video",
+   "arquivo": "midia/floresta-2.mp4",
+   "inicio": 0.5,
+   "mudo": true
+  },
+  {
+   "t": 91.4,
+   "tipo": "imagem",
+   "arquivo": "midia/img/bacteria.jpg",
+   "movimento": "punch",
+   "zoom": 1.6,
+   "foco": [
+    0.5,
+    0.45
+   ]
+  },
+  {
+   "t": 92.9,
+   "tipo": "imagem",
+   "arquivo": "midia/img/tubarao.jpg"
+  },
+  {
+   "t": 94.62,
+   "tipo": "imagem",
+   "arquivo": "midia/img/samambaia.jpg"
+  },
+  {
+   "t": 98.18,
+   "tipo": "imagem",
+   "arquivo": "midia/img/multidao.jpg",
+   "movimento": "zoom_out"
+  },
+  {
+   "t": 100.36,
+   "tipo": "imagem",
+   "arquivo": "midia/img/olhar-ceu.jpg"
+  },
+  {
+   "t": 102.86,
+   "tipo": "imagem",
+   "arquivo": "midia/img/via-lactea.jpg",
+   "movimento": "punch",
+   "zoom": 1.3,
+   "foco": [
+    0.5,
+    0.3
+   ]
+  },
+  {
+   "t": 104.6,
+   "tipo": "palavra",
+   "texto": "POR QUÊ?",
+   "dur": 1.0,
+   "fundo": "preto"
+  },
+  {
+   "t": 105.54,
+   "tipo": "video",
+   "arquivo": "midia/terra-iss-2.mp4",
+   "inicio": 1.0,
+   "mudo": true
+  },
+  {
+   "t": 107.5,
+   "tipo": "video",
+   "arquivo": "midia/artemis2-janela-terra.mp4",
+   "inicio": 0.0,
+   "mudo": true
+  },
+  {
+   "t": 109.72,
+   "tipo": "video",
+   "pausa": true,
+   "dur": 7.0,
+   "musica": "sobe",
+   "musica_nivel_db": 9.0,
+   "arquivo": "midia/artemis1-lancamento.mp4",
+   "inicio": 3.0,
+   "mudo": true,
+   "musica_som": "riser"
+  },
+  {
+   "t": 109.72,
+   "tipo": "video",
+   "pausa": true,
+   "dur": 3.4,
+   "musica": "sobe",
+   "musica_nivel_db": 9.0,
+   "arquivo": "midia/artemis2-decolagem.mp4",
+   "inicio": 0.0,
+   "mudo": true
+  },
+  {
+   "t": 109.72,
+   "tipo": "video",
+   "pausa": true,
+   "dur": 3.4,
+   "musica": "sobe",
+   "musica_nivel_db": 9.0,
+   "arquivo": "midia/artemis2-horizonte.mp4",
+   "inicio": 0.0,
+   "mudo": true
+  },
+  {
+   "t": 109.72,
+   "tipo": "video",
+   "pausa": true,
+   "dur": 3.1,
+   "musica": "sobe",
+   "musica_nivel_db": 9.0,
+   "arquivo": "midia/artemis2-lua.mp4",
+   "inicio": 0.0,
+   "mudo": true
+  },
+  {
+   "t": 109.72,
+   "tipo": "video",
+   "pausa": true,
+   "dur": 0.9,
+   "musica": "sobe",
+   "musica_nivel_db": 9.0,
+   "arquivo": "midia/artemis2-eclipse.mp4",
+   "inicio": 0.0,
+   "mudo": true
+  },
+  {
+   "t": 109.72,
+   "tipo": "video",
+   "pausa": true,
+   "dur": 3.4,
+   "musica": "sobe",
+   "musica_nivel_db": 9.0,
+   "arquivo": "midia/artemis2-terra.mp4",
+   "inicio": 0.0,
+   "mudo": true
+  },
+  {
+   "t": 109.88,
+   "tipo": "imagem",
+   "arquivo": "midia/img/apollo8-tripulacao.jpg",
+   "movimento": "punch",
+   "zoom": 1.3,
+   "foco": [
+    0.5,
+    0.35
+   ]
+  },
+  {
+   "t": 111.94,
+   "tipo": "video",
+   "arquivo": "midia/saturnv-subida.mp4",
+   "inicio": 2.0,
+   "mudo": true
+  },
+  {
+   "t": 115.18,
+   "tipo": "imagem",
+   "arquivo": "midia/img/apollo8-lua.jpg"
+  },
+  {
+   "t": 117.2,
+   "tipo": "video",
+   "arquivo": "midia/er-nave.mp4",
+   "inicio": 0.0,
+   "mudo": true
+  },
+  {
+   "t": 119.08,
+   "tipo": "video",
+   "arquivo": "midia/er-terra-nascendo.mp4",
+   "inicio": 1.0,
+   "mudo": true
+  },
+  {
+   "t": 121.44,
+   "tipo": "imagem",
+   "arquivo": "midia/img/earthrise.jpg",
+   "movimento": "punch",
+   "zoom": 2.4,
+   "foco": [
+    0.52,
+    0.4
+   ]
+  },
+  {
+   "t": 124.8,
+   "tipo": "imagem",
+   "arquivo": "midia/img/earthrise.jpg",
+   "movimento": "zoom_out"
+  },
+  {
+   "t": 128.2,
+   "tipo": "palavra",
+   "texto": "FOI DA TERRA.",
+   "dur": 1.0,
+   "fundo": "preto"
+  },
+  {
+   "t": 129.16,
+   "tipo": "video",
+   "arquivo": "midia/artemis2-terra-longe.mp4",
+   "inicio": 0.0,
+   "mudo": true
+  },
+  {
+   "t": 131.5,
+   "tipo": "video",
+   "arquivo": "midia/terra-iss-4.mp4",
+   "inicio": 1.0,
+   "mudo": true
+  },
+  {
+   "t": 134.9,
+   "tipo": "imagem",
+   "arquivo": "midia/img/voyager.jpg"
+  },
+  {
+   "t": 136.46,
+   "tipo": "imagem",
+   "arquivo": "midia/img/voyager-lancamento.jpg"
+  },
+  {
+   "t": 138.5,
+   "tipo": "video",
+   "arquivo": "midia/orion-terra.mp4",
+   "inicio": 4.0,
+   "mudo": true
+  },
+  {
+   "t": 140.5,
+   "tipo": "video",
+   "arquivo": "midia/hubble-terra-ponto.mp4",
+   "inicio": 0.0,
+   "mudo": true,
+   "movimento": "parado"
+  },
+  {
+   "t": 142.84,
+   "tipo": "imagem",
+   "arquivo": "midia/img/pale-blue-dot.jpg"
+  },
+  {
+   "t": 145.12,
+   "tipo": "imagem",
+   "arquivo": "midia/img/pale-blue-dot.jpg",
+   "movimento": "punch",
+   "zoom": 3.0,
+   "foco": [
+    0.594,
+    0.519
+   ]
+  },
+  {
+   "t": 146.54,
+   "tipo": "video",
+   "arquivo": "midia/apollo11-lancamento.mp4",
+   "inicio": 1.0,
+   "mudo": true
+  },
+  {
+   "t": 147.74,
+   "tipo": "imagem",
+   "arquivo": "midia/img/piramides.jpg",
+   "movimento": "punch",
+   "zoom": 1.5,
+   "foco": [
+    0.45,
+    0.55
+   ]
+  },
+  {
+   "t": 148.86,
+   "tipo": "imagem",
+   "arquivo": "midia/img/abraco.jpg",
+   "movimento": "punch",
+   "zoom": 1.4
+  },
+  {
+   "t": 150.58,
+   "tipo": "imagem",
+   "arquivo": "midia/img/crianca.jpg",
+   "movimento": "zoom_out"
+  },
+  {
+   "t": 152.4,
+   "tipo": "imagem",
+   "arquivo": "midia/img/pale-blue-dot.jpg",
+   "movimento": "punch",
+   "zoom": 4.0,
+   "foco": [
+    0.594,
+    0.519
+   ]
+  },
+  {
+   "t": 154.05,
+   "tipo": "video",
+   "pausa": true,
+   "dur": 5.0,
+   "musica": "sobe",
+   "musica_nivel_db": 9.0,
+   "arquivo": "midia/terra-iss-5.mp4",
+   "inicio": 1.0,
+   "mudo": true
+  },
+  {
+   "t": 154.05,
+   "tipo": "video",
+   "pausa": true,
+   "dur": 5.0,
+   "musica": "sobe",
+   "musica_nivel_db": 9.0,
+   "arquivo": "midia/terra-iss-4.mp4",
+   "inicio": 4.5,
+   "mudo": true
+  },
+  {
+   "t": 154.05,
+   "tipo": "video",
+   "pausa": true,
+   "dur": 5.0,
+   "musica": "sobe",
+   "musica_nivel_db": 9.0,
+   "arquivo": "midia/terra-iss-7.mp4",
+   "inicio": 1.0,
+   "mudo": true
+  },
+  {
+   "t": 154.05,
+   "tipo": "video",
+   "pausa": true,
+   "dur": 5.0,
+   "musica": "sobe",
+   "musica_nivel_db": 9.0,
+   "arquivo": "midia/terra-iss-6.mp4",
+   "inicio": 1.0,
+   "mudo": true
+  },
+  {
+   "t": 154.05,
+   "tipo": "video",
+   "pausa": true,
+   "dur": 3.0,
+   "musica": "sobe",
+   "musica_nivel_db": 9.0,
+   "arquivo": "midia/terra-iss-2.mp4",
+   "inicio": 6.5,
+   "mudo": true
+  },
+  {
+   "t": 154.18,
+   "tipo": "video",
+   "arquivo": "midia/sol-2.mp4",
+   "inicio": 4.0,
+   "mudo": true
+  },
+  {
+   "t": 157.04,
+   "tipo": "palavra",
+   "texto": "TUDO ISSO ACABA.",
+   "dur": 2.0,
+   "fundo": "preto",
+   "fade": true,
+   "musica": "sai",
+   "musica_som": "impacto"
+  },
+  {
+   "t": 159.14,
+   "tipo": "video",
+   "arquivo": "midia/sol-3.mp4",
+   "inicio": 0.5,
+   "mudo": true
+  },
+  {
+   "t": 161.54,
+   "tipo": "imagem",
+   "arquivo": "midia/img/gigante-vermelha.jpg"
+  },
+  {
+   "t": 164.44,
+   "tipo": "imagem",
+   "arquivo": "midia/img/multidao.jpg",
+   "movimento": "punch",
+   "zoom": 1.5
+  },
+  {
+   "t": 166.14,
+   "tipo": "imagem",
+   "arquivo": "midia/img/piramides.jpg",
+   "movimento": "zoom_out"
+  },
+  {
+   "t": 167.98,
+   "tipo": "imagem",
+   "arquivo": "midia/img/astro-banner.jpg"
+  },
+  {
+   "t": 170.18,
+   "tipo": "imagem",
+   "arquivo": "midia/img/astro-banner.jpg",
+   "movimento": "punch",
+   "zoom": 1.8,
+   "foco": [
+    0.5,
+    0.5
+   ]
+  },
+  {
+   "t": 172.2,
+   "tipo": "palavra",
+   "texto": "POR QUE ALGUMA COISA IMPORTA?",
+   "dur": 2.9,
+   "fundo": "preto",
+   "fade": true
+  },
+  {
+   "t": 175.18,
+   "tipo": "imagem",
+   "arquivo": "midia/img/epicuro.jpg"
+  },
+  {
+   "t": 178.44,
+   "tipo": "imagem",
+   "arquivo": "midia/img/epicuro.jpg",
+   "movimento": "punch",
+   "zoom": 1.7,
+   "foco": [
+    0.5,
+    0.35
+   ]
+  },
+  {
+   "t": 181.06,
+   "tipo": "video",
+   "arquivo": "midia/terra-iss-3.mp4",
+   "inicio": 5.0,
+   "mudo": true
+  },
+  {
+   "t": 183.88,
+   "tipo": "imagem",
+   "arquivo": "midia/img/via-lactea.jpg",
+   "movimento": "zoom_out"
+  },
+  {
+   "t": 186.38,
+   "tipo": "imagem",
+   "arquivo": "midia/img/camus.jpg"
+  },
+  {
+   "t": 188.44,
+   "tipo": "imagem",
+   "arquivo": "midia/img/sisifo.jpg"
+  },
+  {
+   "t": 190.6,
+   "tipo": "imagem",
+   "arquivo": "midia/img/sisifo-stuck.jpg"
+  },
+  {
+   "t": 193.72,
+   "tipo": "imagem",
+   "arquivo": "midia/img/sisifo.jpg",
+   "movimento": "punch",
+   "zoom": 1.8,
+   "foco": [
+    0.45,
+    0.4
+   ]
+  },
+  {
+   "t": 195.52,
+   "tipo": "imagem",
+   "arquivo": "midia/img/sisifo-stuck.jpg",
+   "movimento": "punch",
+   "zoom": 1.6,
+   "foco": [
+    0.5,
+    0.35
+   ]
+  },
+  {
+   "t": 197.7,
+   "tipo": "imagem",
+   "arquivo": "midia/img/camus.jpg",
+   "movimento": "punch",
+   "zoom": 1.5,
+   "foco": [
+    0.5,
+    0.35
+   ]
+  },
+  {
+   "t": 199.3,
+   "tipo": "palavra",
+   "texto": "IMAGINE SÍSIFO FELIZ.",
+   "dur": 2.8,
+   "fundo": "preto",
+   "fade": true,
+   "musica": "sai",
+   "musica_som": "riser"
+  },
+  {
+   "t": 202.1,
+   "tipo": "imagem",
+   "arquivo": "midia/img/sisifo.jpg",
+   "movimento": "zoom_out"
+  },
+  {
+   "t": 204.68,
+   "tipo": "video",
+   "arquivo": "midia/saturnv-motores.mp4",
+   "inicio": 0.5,
+   "mudo": true
+  },
+  {
+   "t": 206.0,
+   "tipo": "imagem",
+   "pausa": true,
+   "dur": 4.4,
+   "musica": "sobe",
+   "musica_nivel_db": 9.0,
+   "arquivo": "midia/img/por-do-sol.jpg"
+  },
+  {
+   "t": 206.0,
+   "tipo": "video",
+   "pausa": true,
+   "dur": 4.0,
+   "musica": "sobe",
+   "musica_nivel_db": 9.0,
+   "arquivo": "midia/passaros-1.mp4",
+   "inicio": 6.0,
+   "mudo": true
+  },
+  {
+   "t": 206.0,
+   "tipo": "video",
+   "pausa": true,
+   "dur": 4.0,
+   "musica": "sobe",
+   "musica_nivel_db": 9.0,
+   "arquivo": "midia/oceano-1.mp4",
+   "inicio": 4.0,
+   "mudo": true
+  },
+  {
+   "t": 206.0,
+   "tipo": "video",
+   "pausa": true,
+   "dur": 4.0,
+   "musica": "sobe",
+   "musica_nivel_db": 9.0,
+   "arquivo": "midia/floresta-1.mp4",
+   "inicio": 6.0,
+   "mudo": true
+  },
+  {
+   "t": 206.0,
+   "tipo": "video",
+   "pausa": true,
+   "dur": 4.0,
+   "musica": "sobe",
+   "musica_nivel_db": 9.0,
+   "arquivo": "midia/vulcao-2.mp4",
+   "inicio": 2.0,
+   "mudo": true
+  },
+  {
+   "t": 206.12,
+   "tipo": "video",
+   "arquivo": "midia/oceano-1.mp4",
+   "inicio": 6.0,
+   "mudo": true
+  },
+  {
+   "t": 207.26,
+   "tipo": "imagem",
+   "arquivo": "midia/img/via-lactea.jpg"
+  },
+  {
+   "t": 209.04,
+   "tipo": "video",
+   "arquivo": "midia/terra-iss-1.mp4",
+   "inicio": 5.0,
+   "mudo": true
+  },
+  {
+   "t": 210.56,
+   "tipo": "video",
+   "arquivo": "midia/artemis2-abraco.mp4",
+   "inicio": 0.0,
+   "mudo": true
+  },
+  {
+   "t": 212.0,
+   "tipo": "imagem",
+   "arquivo": "midia/img/abraco.jpg"
+  },
+  {
+   "t": 212.52,
+   "tipo": "imagem",
+   "arquivo": "midia/img/por-do-sol.jpg"
+  },
+  {
+   "t": 214.68,
+   "tipo": "imagem",
+   "arquivo": "midia/img/por-do-sol.jpg",
+   "movimento": "punch",
+   "zoom": 1.5
+  },
+  {
+   "t": 215.84,
+   "tipo": "imagem",
+   "arquivo": "midia/img/crianca.jpg"
+  },
+  {
+   "t": 218.2,
+   "tipo": "imagem",
+   "arquivo": "midia/img/bebe.jpg",
+   "movimento": "zoom_out"
+  },
+  {
+   "t": 220.8,
+   "tipo": "palavra",
+   "texto": "PORQUE ACABA.",
+   "dur": 1.6,
+   "fundo": "preto",
+   "fade": true
+  },
+  {
+   "t": 222.42,
+   "tipo": "imagem",
+   "arquivo": "midia/img/olhar-ceu.jpg"
+  },
+  {
+   "t": 224.54,
+   "tipo": "imagem",
+   "arquivo": "midia/img/escrita.jpg"
+  },
+  {
+   "t": 226.56,
+   "tipo": "imagem",
+   "arquivo": "midia/img/bebe.jpg"
+  },
+  {
+   "t": 228.66,
+   "tipo": "imagem",
+   "arquivo": "midia/img/laboratorio.jpg",
+   "movimento": "punch",
+   "zoom": 1.4
+  },
+  {
+   "t": 231.02,
+   "tipo": "imagem",
+   "arquivo": "midia/img/dna.jpg"
+  },
+  {
+   "t": 232.58,
+   "tipo": "imagem",
+   "arquivo": "midia/img/terra.jpg",
+   "movimento": "zoom_out"
+  },
+  {
+   "t": 235.5,
+   "tipo": "video",
+   "arquivo": "midia/terra-iss-2.mp4",
+   "inicio": 4.0,
+   "mudo": true
+  },
+  {
+   "t": 237.54,
+   "tipo": "imagem",
+   "arquivo": "midia/img/escrita.jpg",
+   "movimento": "punch",
+   "zoom": 2.0,
+   "foco": [
+    0.45,
+    0.45
+   ]
+  },
+  {
+   "t": 240.38,
+   "tipo": "palavra",
+   "texto": "QUEM SEGURA A CANETA É VOCÊ.",
+   "dur": 2.4,
+   "fundo": "preto",
+   "fade": true,
+   "cor": "#FF2D95"
+  },
+  {
+   "t": 242.78,
+   "tipo": "video",
+   "pausa": true,
+   "dur": 5.0,
+   "musica": "sobe",
+   "musica_nivel_db": 11.0,
+   "arquivo": "midia/artemis1-lancamento.mp4",
+   "inicio": 10.0,
+   "mudo": true,
+   "musica_som": "riser"
+  },
+  {
+   "t": 242.78,
+   "tipo": "video",
+   "pausa": true,
+   "dur": 4.0,
+   "musica": "sobe",
+   "musica_nivel_db": 11.0,
+   "arquivo": "midia/terra-iss-6.mp4",
+   "inicio": 5.0,
+   "mudo": true
+  },
+  {
+   "t": 242.78,
+   "tipo": "video",
+   "pausa": true,
+   "dur": 3.4,
+   "musica": "sobe",
+   "musica_nivel_db": 11.0,
+   "arquivo": "midia/artemis2-terra.mp4",
+   "inicio": 0.0,
+   "mudo": true
+  },
+  {
+   "t": 242.78,
+   "tipo": "video",
+   "pausa": true,
+   "dur": 4.0,
+   "musica": "sobe",
+   "musica_nivel_db": 11.0,
+   "arquivo": "midia/apollo11-terra.mp4",
+   "inicio": 1.0,
+   "mudo": true
+  },
+  {
+   "t": 242.78,
+   "tipo": "video",
+   "pausa": true,
+   "dur": 3.0,
+   "musica": "sobe",
+   "musica_nivel_db": 11.0,
+   "arquivo": "midia/terra-iss-5.mp4",
+   "inicio": 6.0,
+   "mudo": true
+  },
+  {
+   "t": 242.78,
+   "tipo": "imagem",
+   "pausa": true,
+   "dur": 4.4,
+   "musica": "sobe",
+   "musica_nivel_db": 11.0,
+   "arquivo": "midia/img/earthrise.jpg"
+  },
+  {
+   "t": 242.98,
+   "tipo": "imagem",
+   "arquivo": "midia/img/olhar-ceu.jpg",
+   "movimento": "zoom_out"
+  },
+  {
+   "t": 244.9,
+   "tipo": "imagem",
+   "arquivo": "midia/img/pale-blue-dot.jpg",
+   "movimento": "punch",
+   "zoom": 2.2,
+   "foco": [
+    0.594,
+    0.519
+   ]
+  },
+  {
+   "t": 246.58,
+   "tipo": "imagem",
+   "arquivo": "midia/img/escrita.jpg",
+   "movimento": "punch",
+   "zoom": 1.6,
+   "foco": [
+    0.45,
+    0.45
+   ]
+  },
+  {
+   "t": 248.42,
+   "tipo": "imagem",
+   "arquivo": "midia/img/multidao.jpg"
+  },
+  {
+   "t": 249.96,
+   "tipo": "palavra",
+   "texto": "PRA VOCÊ, O QUE É A VIDA?",
+   "dur": 2.0,
+   "fundo": "preto"
+  },
+  {
+   "t": 252.0,
+   "tipo": "imagem",
+   "arquivo": "midia/img/earthrise.jpg",
+   "movimento": "zoom_out"
+  },
+  {
+   "t": 253.9,
+   "tipo": "video",
+   "arquivo": "midia/er-terra-alta.mp4",
+   "inicio": 0,
+   "mudo": true,
+   "pausa": true,
+   "dur": 6.0,
+   "musica": "sobe",
+   "musica_nivel_db": 6.0
+  }
+ ]
+}

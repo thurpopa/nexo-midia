@@ -54,6 +54,11 @@ v0 = ini_plano[idx_resp[0]]
 ev(v0 + 2.4, v0 + 7.6, "Titulo",
    r"{\fad(400,500)\fscx88\fscy88\t(0,5200,\fscx104\fscy104)}O QUE É A VIDA?")
 
+# --- CTA dos comentários ("Me fala aí nos comentários")
+k_cta = next(i for i, p in enumerate(mont["planos"]) if abs(p["t"] - 248.42) < 1e-6)
+v = ini_plano[k_cta]
+ev(v, v + 3.4, "CTA", r"{\fad(150,250)\fscx70\fscy70\t(0,180,\fscx100\fscy100)}  COMENTA AÍ: O QUE É A VIDA PRA VOCÊ?  ")
+
 # --- etiqueta de fonte em cada respiro
 for r, k in zip(resp, idx_resp):
     v = ini_plano[k]
@@ -72,6 +77,7 @@ Style: Legenda,Segoe UI Semibold,54,&H00FFFFFF,&H00FFFFFF,&H00000000,&H96000000,
 Style: Rotulo,Segoe UI Black,34,&H00FFFFFF,&H00FFFFFF,&H00000000,&H80000000,0,0,0,0,100,100,2,0,1,2.5,1,1,70,70,60,1
 Style: Fonte,Segoe UI Semibold,30,&H00FFFFFF,&H00FFFFFF,&H00000000,&H80000000,0,0,0,0,100,100,0,0,1,2.2,1,9,60,60,50,1
 Style: Fonte2,Segoe UI Semibold,26,&H00DDDDDD,&H00FFFFFF,&H00000000,&H80000000,0,0,0,0,100,100,0,0,1,2,1,7,60,60,50,1
+Style: CTA,Segoe UI Black,46,&H00FFFFFF,&H00FFFFFF,&H00952DFF,&H00952DFF,0,0,0,0,100,100,1,0,3,14,0,2,60,60,150,1
 Style: Titulo,Segoe UI Black,150,&H00FFFFFF,&H00FFFFFF,&H00000000,&H64000000,0,0,0,0,100,100,4,0,1,6,4,5,60,60,60,1
 
 [Events]

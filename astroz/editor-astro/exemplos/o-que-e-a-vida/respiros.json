@@ -1,0 +1,239 @@
+[
+ {
+  "t": 25.62,
+  "itens": [
+   [
+    "artemis2-tripulacao-caminhando",
+    2.6,
+    0.2
+   ],
+   [
+    "saturnv-ignicao",
+    3.6,
+    0.2
+   ],
+   [
+    "saturnv-motores",
+    3.6,
+    0.8
+   ],
+   [
+    "saturnv-decolagem",
+    6.4,
+    1.0
+   ],
+   [
+    "saturnv-subida",
+    6.4,
+    2.5
+   ]
+  ],
+  "legenda": "Saturn V · Apollo · NASA"
+ },
+ {
+  "t": 61.3,
+  "itens": [
+   [
+    "hubble-orbita",
+    5.0,
+    2.0
+   ],
+   [
+    "img:nebulosa",
+    4.2,
+    0
+   ],
+   [
+    "img:pilares-criacao",
+    4.0,
+    0
+   ],
+   [
+    "img:supernova",
+    4.0,
+    0
+   ],
+   [
+    "img:via-lactea",
+    3.0,
+    0
+   ],
+   [
+    "sol-1",
+    3.6,
+    1.0
+   ]
+  ],
+  "legenda": "Hubble · Webb · SDO — NASA/ESA"
+ },
+ {
+  "t": 85.95,
+  "itens": [
+   [
+    "oceano-1",
+    4.0,
+    1.0
+   ],
+   [
+    "floresta-1",
+    4.0,
+    1.0
+   ],
+   [
+    "agua-viva-1",
+    3.6,
+    0.5
+   ],
+   [
+    "passaros-1",
+    4.0,
+    2.0
+   ],
+   [
+    "tardigrado-1",
+    4.4,
+    1.0
+   ],
+   [
+    "tardigrado-2",
+    3.0,
+    3.0
+   ]
+  ],
+  "legenda": "Natureza · Wikimedia Commons"
+ },
+ {
+  "t": 109.72,
+  "itens": [
+   [
+    "artemis1-lancamento",
+    7.0,
+    3.0
+   ],
+   [
+    "artemis2-decolagem",
+    3.4,
+    0.0
+   ],
+   [
+    "artemis2-horizonte",
+    3.4,
+    0.0
+   ],
+   [
+    "artemis2-lua",
+    3.1,
+    0.0
+   ],
+   [
+    "artemis2-eclipse",
+    0.9,
+    0.0
+   ],
+   [
+    "artemis2-terra",
+    3.4,
+    0.0
+   ]
+  ],
+  "legenda": "Artemis I e II · NASA"
+ },
+ {
+  "t": 154.05,
+  "itens": [
+   [
+    "terra-iss-5",
+    5.0,
+    1.0
+   ],
+   [
+    "terra-iss-4",
+    5.0,
+    4.5
+   ],
+   [
+    "terra-iss-7",
+    5.0,
+    1.0
+   ],
+   [
+    "terra-iss-6",
+    5.0,
+    1.0
+   ],
+   [
+    "terra-iss-2",
+    3.0,
+    6.5
+   ]
+  ],
+  "legenda": "Terra vista da Estação Espacial · NASA"
+ },
+ {
+  "t": 206.0,
+  "itens": [
+   [
+    "img:por-do-sol",
+    4.4,
+    0
+   ],
+   [
+    "passaros-1",
+    4.0,
+    6.0
+   ],
+   [
+    "oceano-1",
+    4.0,
+    4.0
+   ],
+   [
+    "floresta-1",
+    4.0,
+    6.0
+   ],
+   [
+    "vulcao-2",
+    4.0,
+    2.0
+   ]
+  ],
+  "legenda": "Natureza · Wikimedia Commons"
+ },
+ {
+  "t": 242.78,
+  "itens": [
+   [
+    "artemis1-lancamento",
+    5.0,
+    10.0
+   ],
+   [
+    "terra-iss-6",
+    4.0,
+    5.0
+   ],
+   [
+    "artemis2-terra",
+    3.4,
+    0.0
+   ],
+   [
+    "apollo11-terra",
+    4.0,
+    1.0
+   ],
+   [
+    "terra-iss-5",
+    3.0,
+    6.0
+   ],
+   [
+    "img:earthrise",
+    4.4,
+    0
+   ]
+  ],
+  "legenda": "Artemis I · ISS · Apollo — NASA"
+ }
+]
