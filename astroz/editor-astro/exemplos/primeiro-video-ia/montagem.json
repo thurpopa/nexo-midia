@@ -1,0 +1,1529 @@
+{
+"config": {
+"gancho": 44.74,
+"musica_db_abaixo": 16.5,
+"musica": [
+{
+"arquivo": "midia/musica/digital-clouds_175.mp3",
+"de": 0,
+"ate": 44.74
+},
+{
+"arquivo": "midia/musica/sleepy-cat_135.mp3",
+"ate": 110.54
+},
+{
+"arquivo": "midia/musica/a-blue-day_150.mp3",
+"inicio": 26,
+"ate": 201.68,
+"db": -2.5
+},
+{
+"arquivo": "midia/musica/deep-meditation_109.mp3",
+"inicio": 22,
+"ate": 296.0
+},
+{
+"arquivo": "midia/musica/digital-clouds_175.mp3",
+"ate": 382.58
+},
+{
+"arquivo": "midia/musica/unforgiven_890.mp3",
+"inicio": 40,
+"ate": 603.04,
+"db": -1.5
+},
+{
+"arquivo": "midia/musica/deep-meditation_109.mp3",
+"inicio": 22,
+"ate": "fim"
+}
+],
+"impactos": [
+{
+"t": 382.58,
+"dur": 0.6,
+"som": "riser"
+},
+{
+"t": 603.04,
+"dur": 0.5,
+"som": "swoosh"
+}
+]
+},
+"planos": [
+{
+"t": 0.0,
+"tipo": "imagem",
+"arquivo": "midia/novas/artigos/lacker_post_topo.png",
+"movimento": "zoom_out"
+},
+{
+"t": 3.64,
+"tipo": "imagem",
+"arquivo": "midia/novas/artigos/lacker_post_pe_dois_olhos.png",
+"movimento": "push",
+"escala": 0.92
+},
+{
+"t": 6.589,
+"tipo": "video",
+"arquivo": "midia/graf/g01_terminal_pe.mp4",
+"mudo": true,
+"dividir": false
+},
+{
+"t": 9.36,
+"tipo": "meme",
+"arquivo": "midia/novas/anime/anime_rindo_2.png",
+"dur": 0.75,
+"entrada": "sobe",
+"pos": "dir",
+"escala": 0.55
+},
+{
+"t": 9.72,
+"tipo": "imagem",
+"arquivo": "midia/novas/artigos/artigo_riemann_alpoge_claude_titulo.png",
+"movimento": "push"
+},
+{
+"t": 16.39,
+"tipo": "video",
+"arquivo": "midia/graf/g02_lean_17mi.mp4",
+"mudo": true,
+"dividir": false
+},
+{
+"t": 22.036,
+"tipo": "imagem",
+"arquivo": "midia/prints/p14_lean_cert.png",
+"movimento": "push"
+},
+{
+"t": 25.52,
+"tipo": "video",
+"arquivo": "midia/graf/g03_ninguem_entende.mp4",
+"mudo": true,
+"musica": "sai",
+"musica_som": "whoosh",
+"dividir": false
+},
+{
+"t": 28.58,
+"tipo": "video",
+"arquivo": "midia/graf/g04_seis_anos.mp4",
+"mudo": true,
+"musica": "sai",
+"musica_som": "impacto",
+"dividir": false
+},
+{
+"t": 31.752,
+"tipo": "video",
+"arquivo": "midia/graf/g02b_lean_fundo.mp4",
+"mudo": true,
+"dividir": false
+},
+{
+"t": 34.48,
+"tipo": "video",
+"arquivo": "midia/graf/g05_pergunta_errada.mp4",
+"mudo": true,
+"musica": "sai",
+"musica_som": "swoosh",
+"dividir": false
+},
+{
+"t": 37.397,
+"tipo": "video",
+"arquivo": "midia/detroit_bruto/markus.mp4",
+"inicio": 74,
+"mudo": true
+},
+{
+"t": 41.651,
+"tipo": "video",
+"arquivo": "midia/detroit_bruto/hank_cenas.mp4",
+"inicio": 80.5,
+"mudo": true
+},
+{
+"t": 44.724,
+"tipo": "imagem",
+"arquivo": "midia/prints/p09_imo.png",
+"movimento": "push"
+},
+{
+"tipo": "impacto",
+"t": 44.74,
+"dur": 0.5
+},
+{
+"t": 48.56,
+"tipo": "imagem",
+"arquivo": "midia/novas/artigos/nobel_2024_hassabis_jumper_comunicado.png",
+"movimento": "push"
+},
+{
+"t": 52.572,
+"tipo": "imagem",
+"arquivo": "midia/novas/artigos/lean_navier_repositorio_github.png",
+"movimento": "push"
+},
+{
+"t": 56.332,
+"tipo": "imagem",
+"arquivo": "midia/novas/fotos/foto_lacker_github.png",
+"movimento": "push",
+"escala": 0.72
+},
+{
+"t": 58.292,
+"tipo": "imagem",
+"arquivo": "midia/novas/artigos/artigo_gpt3_titulo_autores.png",
+"movimento": "push"
+},
+{
+"t": 62.162,
+"tipo": "video",
+"arquivo": "midia/graf/g07_175bi.mp4",
+"mudo": true,
+"dividir": false
+},
+{
+"t": 65.496,
+"tipo": "video",
+"arquivo": "midia/graf/g08_nao_sei.mp4",
+"mudo": true,
+"dividir": false
+},
+{
+"t": 67.54,
+"tipo": "imagem",
+"arquivo": "midia/novas/artigos/lacker_post_olhos_trecho.png",
+"movimento": "punch",
+"zoom": 1.6,
+"foco": [
+0.3,
+0.74
+]
+},
+{
+"t": 71.549,
+"tipo": "video",
+"arquivo": "midia/graf/g62_chat_sol.mp4",
+"mudo": true,
+"dividir": false
+},
+{
+"t": 76.18,
+"tipo": "imagem",
+"arquivo": "midia/prints/p01_lacker.png",
+"movimento": "pan_baixo"
+},
+{
+"t": 76.22,
+"tipo": "meme",
+"arquivo": "midia/novas/anime/anime_desentendida_1.png",
+"dur": 0.9,
+"entrada": "sobe",
+"pos": "dir",
+"escala": 0.5
+},
+{
+"t": 78.051,
+"tipo": "video",
+"arquivo": "midia/graf/g63_chat_1700.mp4",
+"mudo": true,
+"dividir": false
+},
+{
+"t": 83.06,
+"tipo": "meme",
+"arquivo": "midia/novas/anime/anime_confusa_1.png",
+"dur": 0.85,
+"entrada": "sobe",
+"pos": "esq",
+"escala": 0.5
+},
+{
+"t": 85.36,
+"tipo": "meme",
+"arquivo": "midia/novas/memes/meme_the_rock_sobrancelha.png",
+"som": "midia/novas/sons/meme_rock_sobrancelha.wav",
+"dur": 1.7,
+"musica": "sai",
+"entrada": "encolhe",
+"fundo": "blur"
+},
+{
+"t": 86.26,
+"tipo": "palavra",
+"texto": "TIO DO CHURRASCO",
+"dur": 2.2
+},
+{
+"t": 87.664,
+"tipo": "imagem",
+"arquivo": "midia/novas/artigos/artigo_gpt3_pagina1.png",
+"movimento": "punch",
+"zoom": 1.9,
+"foco": [
+0.5,
+0.11
+]
+},
+{
+"t": 90.424,
+"tipo": "video",
+"arquivo": "midia/graf/g55_chatgpt.mp4",
+"mudo": true,
+"dividir": false
+},
+{
+"t": 96.107,
+"tipo": "video",
+"arquivo": "midia/graf/g09_1mi_5dias.mp4",
+"mudo": true,
+"dividir": false
+},
+{
+"t": 100.552,
+"tipo": "video",
+"arquivo": "midia/graf/g10_barras_100mi.mp4",
+"mudo": true,
+"dividir": false
+},
+{
+"t": 107.98,
+"tipo": "meme",
+"arquivo": "midia/novas/memes/meme_megamind_espiando.png",
+"dur": 0.85,
+"entrada": "encolhe"
+},
+{
+"t": 108.82,
+"tipo": "palavra",
+"texto": "O MUNDO INTEIRO OUVINDO",
+"dur": 2.0,
+"fundo": "preto"
+},
+{
+"t": 110.54,
+"tipo": "imagem",
+"arquivo": "midia/novas/artigos/artigo_mata_avianca_cabecalho.png",
+"movimento": "push",
+"escala": 0.86
+},
+{
+"t": 115.736,
+"tipo": "video",
+"arquivo": "midia/graf/g11_6_casos.mp4",
+"mudo": true,
+"dividir": false
+},
+{
+"t": 119.1,
+"tipo": "meme",
+"arquivo": "midia/novas/anime/anime_facepalm_1.png",
+"dur": 1.0,
+"entrada": "sobe",
+"pos": "dir",
+"escala": 0.5
+},
+{
+"t": 119.3,
+"tipo": "imagem",
+"arquivo": "midia/novas/artigos/artigo_mata_avianca_trecho_chatgpt.png",
+"movimento": "push",
+"escala": 0.92
+},
+{
+"t": 123.434,
+"tipo": "palavra",
+"texto": "GUARDA ESSE ADVOGADO",
+"dur": 2.3,
+"fundo": "preto"
+},
+{
+"t": 125.84,
+"tipo": "imagem",
+"arquivo": "midia/prints/p04_bard.png",
+"movimento": "push"
+},
+{
+"t": 130.962,
+"tipo": "video",
+"arquivo": "midia/graf/g12_100bi.mp4",
+"mudo": true,
+"musica": "sai",
+"musica_som": "grave",
+"musica_dur": 2.6,
+"dividir": false
+},
+{
+"t": 135.14,
+"tipo": "video",
+"arquivo": "midia/graf/g13_na_propaganda.mp4",
+"mudo": true,
+"dividir": false
+},
+{
+"t": 137.0,
+"tipo": "imagem",
+"arquivo": "midia/prints/p04b_bard.png",
+"movimento": "push"
+},
+{
+"t": 138.9,
+"tipo": "meme",
+"arquivo": "midia/novas/memes/meme_gato_gargalhando.png",
+"som": "midia/novas/sons/sfx_risadinha.wav",
+"dur": 1.5,
+"musica": "sai",
+"escala": 0.5,
+"fundo": "blur"
+},
+{
+"t": 138.976,
+"tipo": "imagem",
+"arquivo": "midia/prints/p26_gemini.png",
+"movimento": "push"
+},
+{
+"t": 142.12,
+"tipo": "video",
+"arquivo": "midia/graf/g14_corrida_2023.mp4",
+"mudo": true,
+"dividir": false
+},
+{
+"t": 148.075,
+"tipo": "video",
+"arquivo": "midia/graf/g56_sora.mp4",
+"mudo": true,
+"dividir": false
+},
+{
+"t": 153.49,
+"tipo": "video",
+"arquivo": "midia/graf/g15_encerrado.mp4",
+"mudo": true,
+"musica": "sai",
+"musica_som": "tech",
+"musica_dur": 2.6,
+"dividir": false
+},
+{
+"t": 158.899,
+"tipo": "palavra",
+"texto": "DEEPFAKE E CUSTO",
+"dur": 2.6,
+"fundo": "preto"
+},
+{
+"t": 162.185,
+"tipo": "video",
+"arquivo": "midia/graf/g16_acertar_demais.mp4",
+"mudo": true,
+"dividir": false
+},
+{
+"t": 168.92,
+"tipo": "palavra",
+"texto": "QUASE NINGUÉM COMENTOU",
+"dur": 2.0,
+"fundo": "preto"
+},
+{
+"t": 169.667,
+"tipo": "video",
+"arquivo": "midia/detroit_bruto/cidade.mp4",
+"inicio": 50,
+"mudo": true
+},
+{
+"t": 175.331,
+"tipo": "video",
+"arquivo": "midia/graf/g57_o1.mp4",
+"mudo": true,
+"dividir": false
+},
+{
+"t": 180.967,
+"tipo": "video",
+"arquivo": "midia/graf/g17_aime.mp4",
+"mudo": true,
+"dividir": false
+},
+{
+"t": 184.16,
+"tipo": "meme",
+"arquivo": "midia/novas/anime/anime_chocada_2.png",
+"som": "midia/novas/sons/meme_anime_ahh.wav",
+"dur": 1.2,
+"musica": "sai",
+"entrada": "sobe",
+"pos": "dir",
+"escala": 0.6
+},
+{
+"t": 184.48,
+"tipo": "video",
+"arquivo": "midia/graf/g18_trocar_de_time.mp4",
+"mudo": true,
+"musica": "sai",
+"musica_som": "impacto",
+"dividir": false
+},
+{
+"t": 187.055,
+"tipo": "imagem",
+"arquivo": "midia/novas/artigos/nobel_2024_hassabis_jumper_comunicado.png",
+"movimento": "punch",
+"zoom": 1.5,
+"foco": [
+0.35,
+0.22
+]
+},
+{
+"t": 191.953,
+"tipo": "video",
+"arquivo": "midia/graf/g19_nobel.mp4",
+"mudo": true,
+"dividir": false
+},
+{
+"t": 195.178,
+"tipo": "video",
+"arquivo": "midia/graf/g01b_terminal_pe_cinza.mp4",
+"mudo": true,
+"dividir": false
+},
+{
+"t": 196.569,
+"tipo": "imagem",
+"arquivo": "midia/novas/fotos/foto_hassabis_nobel.jpg",
+"movimento": "push"
+},
+{
+"t": 199.1,
+"tipo": "imagem",
+"arquivo": "midia/novas/fotos/foto_jumper_nobel.jpg",
+"movimento": "push"
+},
+{
+"t": 201.503,
+"tipo": "video",
+"arquivo": "midia/detroit_bruto/cidade.mp4",
+"inicio": 36,
+"mudo": true
+},
+{
+"t": 201.56,
+"tipo": "meme",
+"arquivo": "midia/novas/memes/meme_hamster_encarando.png",
+"dur": 1.0,
+"escala": 0.55
+},
+{
+"t": 207.68,
+"tipo": "video",
+"arquivo": "midia/detroit_bruto/abertura.mp4",
+"inicio": 2.0,
+"mudo": true
+},
+{
+"t": 211.28,
+"tipo": "video",
+"arquivo": "midia/detroit_bruto/cidade.mp4",
+"inicio": 20,
+"mudo": true
+},
+{
+"t": 215.28,
+"tipo": "video",
+"arquivo": "midia/detroit_bruto/cidade.mp4",
+"inicio": 26,
+"mudo": true
+},
+{
+"t": 218.997,
+"tipo": "video",
+"arquivo": "midia/graf/g44_divergente.mp4",
+"mudo": true,
+"dividir": false
+},
+{
+"t": 221.229,
+"tipo": "video",
+"arquivo": "midia/detroit_bruto/hank_cenas.mp4",
+"inicio": 86,
+"mudo": true
+},
+{
+"t": 227.28,
+"tipo": "video",
+"arquivo": "midia/detroit_bruto/hank_cenas.mp4",
+"inicio": 98,
+"mudo": true
+},
+{
+"t": 234.72,
+"tipo": "video",
+"arquivo": "midia/detroit_bruto/markus.mp4",
+"inicio": 2,
+"mudo": true
+},
+{
+"t": 238.34,
+"tipo": "video",
+"arquivo": "midia/graf/g58_escada1.mp4",
+"mudo": true,
+"dividir": false
+},
+{
+"t": 242.52,
+"tipo": "imagem",
+"arquivo": "midia/prints/p26_gemini.png",
+"movimento": "punch",
+"zoom": 1.4,
+"foco": [
+0.5,
+0.6
+]
+},
+{
+"t": 245.8,
+"tipo": "video",
+"arquivo": "midia/graf/g59_escada2.mp4",
+"mudo": true,
+"dividir": false
+},
+{
+"t": 250.32,
+"tipo": "video",
+"arquivo": "midia/detroit_bruto/kara_alice.mp4",
+"inicio": 56,
+"mudo": true
+},
+{
+"t": 254.0,
+"tipo": "video",
+"arquivo": "midia/graf/g60_escada3.mp4",
+"mudo": true,
+"dividir": false
+},
+{
+"t": 254.04,
+"tipo": "meme",
+"arquivo": "midia/novas/anime/anime_decepcionada_1.png",
+"dur": 0.85,
+"entrada": "sobe",
+"pos": "dir",
+"escala": 0.5
+},
+{
+"t": 258.84,
+"tipo": "video",
+"arquivo": "midia/graf/g61_escada_final.mp4",
+"mudo": true,
+"dividir": false
+},
+{
+"t": 263.249,
+"tipo": "video",
+"arquivo": "midia/graf/g22_icones.mp4",
+"mudo": true,
+"dividir": false
+},
+{
+"t": 266.029,
+"tipo": "video",
+"arquivo": "midia/graf/g21_agi_chegou.mp4",
+"mudo": true,
+"dividir": false
+},
+{
+"t": 267.84,
+"tipo": "meme",
+"arquivo": "midia/novas/memes/meme_chill_guy.png",
+"dur": 1.2,
+"entrada": "sobe",
+"pos": "centro",
+"escala": 0.7
+},
+{
+"t": 268.017,
+"tipo": "video",
+"arquivo": "midia/detroit_bruto/cidade.mp4",
+"inicio": 110,
+"mudo": true
+},
+{
+"t": 271.745,
+"tipo": "imagem",
+"arquivo": "midia/prints/p07b_figure.png",
+"movimento": "push"
+},
+{
+"t": 275.41,
+"tipo": "video",
+"arquivo": "midia/graf/g23_11meses.mp4",
+"mudo": true,
+"dividir": false
+},
+{
+"t": 276.499,
+"tipo": "video",
+"arquivo": "midia/graf/g24_turnos.mp4",
+"mudo": true,
+"dividir": false
+},
+{
+"t": 277.756,
+"tipo": "video",
+"arquivo": "midia/graf/g25_30mil.mp4",
+"mudo": true,
+"dividir": false
+},
+{
+"t": 280.312,
+"tipo": "video",
+"arquivo": "midia/graf/g26_neo.mp4",
+"mudo": true,
+"dividir": false
+},
+{
+"t": 287.102,
+"tipo": "video",
+"arquivo": "midia/detroit_bruto/kara_alice.mp4",
+"inicio": 8.0,
+"mudo": true
+},
+{
+"t": 292.337,
+"tipo": "video",
+"arquivo": "midia/graf/g27_estagiario.mp4",
+"mudo": true,
+"dividir": false
+},
+{
+"t": 295.5,
+"tipo": "meme",
+"arquivo": "midia/novas/memes/meme_torcedor_decepcionado.png",
+"som": "midia/novas/sons/meme_bruh.wav",
+"dur": 1.2,
+"musica": "sai",
+"escala": 0.5,
+"fundo": "blur"
+},
+{
+"t": 295.955,
+"tipo": "palavra",
+"texto": "AGORA SEGURA",
+"dur": 1.5,
+"fundo": "preto",
+"musica": "sai",
+"musica_som": "riser"
+},
+{
+"t": 297.24,
+"tipo": "imagem",
+"arquivo": "midia/prints/p09_imo.png",
+"movimento": "push"
+},
+{
+"t": 305.382,
+"tipo": "video",
+"arquivo": "midia/graf/g28_imo.mp4",
+"mudo": true,
+"dividir": false
+},
+{
+"t": 310.868,
+"tipo": "video",
+"arquivo": "midia/graf/g01b_terminal_pe_cinza.mp4",
+"mudo": true,
+"dividir": false
+},
+{
+"t": 311.42,
+"tipo": "meme",
+"arquivo": "midia/novas/memes/meme_absolute_cinema.png",
+"som": "midia/novas/sons/meme_xbox_achievement.wav",
+"dur": 1.5,
+"musica": "sai",
+"entrada": "encolhe",
+"fundo": "blur"
+},
+{
+"t": 314.137,
+"tipo": "imagem",
+"arquivo": "midia/prints/p26_gemini.png",
+"movimento": "push"
+},
+{
+"t": 317.4,
+"tipo": "imagem",
+"arquivo": "midia/prints/p10_clay.png",
+"movimento": "push"
+},
+{
+"t": 322.24,
+"tipo": "palavra",
+"texto": "US$ 1 MILHÃO CADA",
+"dur": 2.8,
+"fundo": "preto"
+},
+{
+"t": 324.84,
+"tipo": "video",
+"arquivo": "midia/graf/g29_milenio.mp4",
+"mudo": true,
+"dividir": false
+},
+{
+"t": 330.44,
+"tipo": "imagem",
+"arquivo": "midia/novas/fotos/foto_perelman_1993.jpg",
+"movimento": "punch",
+"zoom": 1.25,
+"foco": [
+0.5,
+0.42
+]
+},
+{
+"t": 334.246,
+"tipo": "video",
+"arquivo": "midia/graf/g30_fatura.mp4",
+"mudo": true,
+"dividir": false
+},
+{
+"t": 337.68,
+"tipo": "meme",
+"arquivo": "midia/novas/memes/meme_banana_cat_chorando.png",
+"som": "midia/novas/sons/meme_sad_violin.wav",
+"dur": 1.9,
+"musica": "sai",
+"escala": 0.5,
+"fundo": "blur"
+},
+{
+"t": 338.04,
+"tipo": "imagem",
+"arquivo": "midia/prints/p11_navier.png",
+"movimento": "push"
+},
+{
+"t": 343.519,
+"tipo": "video",
+"arquivo": "midia/graf/g31_navier.mp4",
+"mudo": true,
+"dividir": false
+},
+{
+"t": 349.4,
+"tipo": "palavra",
+"texto": "EXPLODIR",
+"dur": 1.7,
+"fundo": "preto",
+"musica": "sai",
+"musica_som": "impacto"
+},
+{
+"t": 350.885,
+"tipo": "video",
+"arquivo": "midia/graf/g32_10mil_agentes.mp4",
+"mudo": true,
+"dividir": false
+},
+{
+"t": 354.972,
+"tipo": "video",
+"arquivo": "midia/graf/g33_mas.mp4",
+"mudo": true,
+"dividir": false
+},
+{
+"t": 356.2,
+"tipo": "video",
+"arquivo": "midia/graf/g34_forca_externa.mp4",
+"mudo": true,
+"dividir": false
+},
+{
+"t": 361.5,
+"tipo": "imagem",
+"arquivo": "midia/prints/p11_navier.png",
+"movimento": "punch",
+"zoom": 1.6,
+"foco": [
+0.5,
+0.85
+]
+},
+{
+"t": 364.384,
+"tipo": "video",
+"arquivo": "midia/graf/g35_treta.mp4",
+"mudo": true,
+"musica": "sai",
+"musica_som": "grave",
+"dividir": false
+},
+{
+"t": 365.727,
+"tipo": "imagem",
+"arquivo": "midia/novas/fotos/foto_buckmaster_2024.jpg",
+"movimento": "push",
+"escala": 0.86
+},
+{
+"t": 370.76,
+"tipo": "imagem",
+"arquivo": "midia/novas/artigos/lean_navier_teorema_github.png",
+"movimento": "push",
+"escala": 0.95
+},
+{
+"t": 373.52,
+"tipo": "meme",
+"arquivo": "midia/novas/anime/anime_emburrada_1.png",
+"dur": 0.85,
+"entrada": "sobe",
+"pos": "esq",
+"escala": 0.5
+},
+{
+"t": 374.32,
+"tipo": "imagem",
+"arquivo": "midia/novas/fotos/foto_buckmaster_2024_grupo.jpg",
+"movimento": "push",
+"escala": 0.8
+},
+{
+"t": 378.6,
+"tipo": "meme",
+"arquivo": "midia/novas/memes/meme_mr_incredible_sombrio.png",
+"som": "midia/novas/sons/meme_dun_dun.wav",
+"dur": 1.7,
+"musica": "sai",
+"fundo": "preto",
+"escala": 0.6
+},
+{
+"t": 379.02,
+"tipo": "video",
+"arquivo": "midia/graf/g36_alpoge.mp4",
+"mudo": true,
+"dividir": false
+},
+{
+"t": 381.26,
+"tipo": "imagem",
+"arquivo": "midia/novas/fotos/foto_alpoge_2024.jpg",
+"movimento": "push",
+"escala": 0.6
+},
+{
+"t": 382.5,
+"tipo": "imagem",
+"arquivo": "midia/novas/artigos/artigo_alpoge_carta_pagina1.png",
+"movimento": "punch",
+"zoom": 1.35,
+"foco": [
+0.5,
+0.2
+]
+},
+{
+"t": 387.679,
+"tipo": "imagem",
+"arquivo": "midia/prints/p11_navier.png",
+"movimento": "punch",
+"zoom": 1.4,
+"foco": [
+0.5,
+0.3
+]
+},
+{
+"t": 387.68,
+"tipo": "meme",
+"arquivo": "midia/novas/anime/anime_chocada_3.png",
+"dur": 0.85,
+"entrada": "sobe",
+"pos": "dir",
+"escala": 0.62
+},
+{
+"t": 392.6,
+"tipo": "video",
+"arquivo": "midia/graf/g37_rascunho.mp4",
+"mudo": true,
+"dividir": false
+},
+{
+"t": 395.542,
+"tipo": "imagem",
+"arquivo": "midia/prints/p13b_riemann.png",
+"movimento": "punch",
+"zoom": 1.8,
+"foco": [
+0.4,
+0.88
+]
+},
+{
+"t": 396.84,
+"tipo": "video",
+"arquivo": "midia/graf/g38_riemann.mp4",
+"mudo": true,
+"musica": "sai",
+"musica_som": "riser",
+"dividir": false
+},
+{
+"t": 398.84,
+"tipo": "imagem",
+"arquivo": "midia/novas/artigos/artigo_alpoge_carta_trecho_claude.png",
+"movimento": "push",
+"escala": 0.94
+},
+{
+"t": 400.342,
+"tipo": "imagem",
+"arquivo": "midia/novas/artigos/lean_riemann_teorema_main.png",
+"movimento": "push"
+},
+{
+"t": 404.74,
+"tipo": "imagem",
+"arquivo": "midia/novas/artigos/lean_riemann_verificacao_175187_modulos.png",
+"movimento": "push",
+"escala": 0.9
+},
+{
+"t": 410.18,
+"tipo": "video",
+"arquivo": "midia/graf/g40_ta_correta.mp4",
+"mudo": true,
+"musica": "sai",
+"musica_som": "tech",
+"dividir": false
+},
+{
+"t": 411.5,
+"tipo": "imagem",
+"arquivo": "midia/novas/artigos/artigo_riemann_alpoge_claude_pagina1.png",
+"movimento": "push"
+},
+{
+"t": 416.318,
+"tipo": "imagem",
+"arquivo": "midia/prints/p10_clay.png",
+"movimento": "punch",
+"zoom": 1.6,
+"foco": [
+0.35,
+0.35
+]
+},
+{
+"t": 419.24,
+"tipo": "meme",
+"arquivo": "midia/novas/anime/anime_triste_4.png",
+"dur": 0.9,
+"entrada": "sobe",
+"pos": "dir",
+"escala": 0.5
+},
+{
+"t": 419.847,
+"tipo": "video",
+"arquivo": "midia/graf/g29b_milenio_ativo.mp4",
+"mudo": true,
+"dividir": false
+},
+{
+"t": 425.683,
+"tipo": "video",
+"arquivo": "midia/graf/g41_ativo.mp4",
+"mudo": true,
+"musica": "sai",
+"musica_som": "grave",
+"dividir": false
+},
+{
+"t": 426.6,
+"tipo": "imagem",
+"arquivo": "midia/prints/p10_clay.png",
+"movimento": "push",
+"zoom": 1.15,
+"foco": [
+0.55,
+0.6
+]
+},
+{
+"t": 432.04,
+"tipo": "meme",
+"arquivo": "midia/novas/memes/meme_esqueleto_esperando.png",
+"dur": 0.9,
+"escala": 0.5
+},
+{
+"t": 432.98,
+"tipo": "palavra",
+"texto": "A VERSÃO HONESTA",
+"dur": 2.0,
+"fundo": "preto"
+},
+{
+"t": 434.423,
+"tipo": "video",
+"arquivo": "midia/graf/g02b_lean_fundo.mp4",
+"mudo": true,
+"dividir": false
+},
+{
+"t": 436.1,
+"tipo": "video",
+"arquivo": "midia/graf/g29b_milenio_ativo.mp4",
+"mudo": true,
+"dividir": false
+},
+{
+"t": 441.998,
+"tipo": "video",
+"arquivo": "midia/graf/g42_podem.mp4",
+"mudo": true,
+"musica": "sai",
+"musica_som": "swoosh",
+"dividir": false
+},
+{
+"t": 442.663,
+"tipo": "imagem",
+"arquivo": "midia/novas/fotos/foto_perelman_1993.jpg",
+"movimento": "punch",
+"zoom": 1.5,
+"foco": [
+0.5,
+0.4
+]
+},
+{
+"t": 446.016,
+"tipo": "imagem",
+"arquivo": "midia/novas/artigos/lean_riemann_teorema_main.png",
+"movimento": "punch",
+"zoom": 1.5,
+"foco": [
+0.3,
+0.3
+]
+},
+{
+"t": 449.208,
+"tipo": "video",
+"arquivo": "midia/graf/g43_maquina_confere.mp4",
+"mudo": true,
+"musica": "sai",
+"musica_som": "tech",
+"dividir": false
+},
+{
+"t": 451.234,
+"tipo": "video",
+"arquivo": "midia/detroit_bruto/cidade.mp4",
+"inicio": 72,
+"mudo": true
+},
+{
+"t": 455.889,
+"tipo": "video",
+"arquivo": "midia/detroit_bruto/cidade.mp4",
+"inicio": 1.5,
+"mudo": true
+},
+{
+"t": 458.76,
+"tipo": "meme",
+"arquivo": "midia/novas/memes/meme_anime_escondida_exterminador.png",
+"dur": 1.1,
+"escala": 0.55
+},
+{
+"t": 458.898,
+"tipo": "video",
+"arquivo": "midia/detroit_bruto/cidade.mp4",
+"inicio": 9.0,
+"mudo": true
+},
+{
+"t": 464.411,
+"tipo": "video",
+"arquivo": "midia/detroit_bruto/cidade.mp4",
+"inicio": 110,
+"mudo": true
+},
+{
+"t": 467.34,
+"tipo": "video",
+"arquivo": "midia/detroit_bruto/kara_alice.mp4",
+"inicio": 26,
+"mudo": true
+},
+{
+"t": 469.232,
+"tipo": "video",
+"arquivo": "midia/detroit_bruto/markus.mp4",
+"inicio": 74,
+"mudo": true
+},
+{
+"t": 469.951,
+"tipo": "video",
+"arquivo": "midia/detroit_bruto/cidade.mp4",
+"inicio": 92,
+"mudo": true
+},
+{
+"t": 470.46,
+"tipo": "video",
+"arquivo": "midia/detroit_bruto/kara_alice.mp4",
+"inicio": 62,
+"mudo": true
+},
+{
+"t": 473.26,
+"tipo": "video",
+"arquivo": "midia/detroit_bruto/markus.mp4",
+"inicio": 44,
+"mudo": true
+},
+{
+"t": 479.04,
+"tipo": "video",
+"arquivo": "midia/detroit_bruto/hank_cenas.mp4",
+"inicio": 62,
+"mudo": true
+},
+{
+"t": 484.683,
+"tipo": "video",
+"arquivo": "midia/detroit_bruto/hank_cenas.mp4",
+"inicio": 17.5,
+"mudo": true
+},
+{
+"t": 488.839,
+"tipo": "video",
+"arquivo": "midia/detroit_bruto/kara_alice.mp4",
+"inicio": 68,
+"mudo": true
+},
+{
+"t": 492.64,
+"tipo": "video",
+"arquivo": "midia/detroit_bruto/markus.mp4",
+"inicio": 80,
+"mudo": true
+},
+{
+"t": 495.26,
+"tipo": "palavra",
+"texto": "STANFORD · 22 A 25 ANOS",
+"dur": 3.0,
+"fundo": "preto"
+},
+{
+"t": 498.46,
+"tipo": "imagem",
+"arquivo": "midia/prints/p26_gemini.png",
+"movimento": "punch",
+"zoom": 1.3,
+"foco": [
+0.5,
+0.62
+]
+},
+{
+"t": 500.874,
+"tipo": "video",
+"arquivo": "midia/graf/g45_menos19.mp4",
+"mudo": true,
+"dividir": false
+},
+{
+"t": 509.42,
+"tipo": "meme",
+"arquivo": "midia/novas/anime/anime_triste_3.png",
+"som": "midia/novas/sons/meme_emotional_damage.wav",
+"dur": 1.9,
+"musica": "sai",
+"entrada": "sobe",
+"pos": "centro",
+"escala": 0.75
+},
+{
+"t": 509.64,
+"tipo": "video",
+"arquivo": "midia/detroit_bruto/hank_cenas.mp4",
+"inicio": 66,
+"mudo": true
+},
+{
+"t": 511.807,
+"tipo": "imagem",
+"arquivo": "midia/prints/p16_end_conv.png",
+"movimento": "push"
+},
+{
+"t": 521.032,
+"tipo": "video",
+"arquivo": "midia/graf/g46_altamente_incerta.mp4",
+"mudo": true,
+"dividir": false
+},
+{
+"t": 525.06,
+"tipo": "imagem",
+"arquivo": "midia/prints/p17_regra.png",
+"movimento": "push"
+},
+{
+"t": 525.1,
+"tipo": "meme",
+"arquivo": "midia/novas/anime/anime_pensativa_1.png",
+"dur": 0.9,
+"entrada": "sobe",
+"pos": "dir",
+"escala": 0.5
+},
+{
+"t": 525.973,
+"tipo": "video",
+"arquivo": "midia/graf/g47_12nov.mp4",
+"mudo": true,
+"dividir": false
+},
+{
+"t": 529.253,
+"tipo": "imagem",
+"arquivo": "midia/prints/p17_regra.png",
+"movimento": "punch",
+"zoom": 1.5,
+"foco": [
+0.4,
+0.45
+]
+},
+{
+"t": 537.46,
+"tipo": "meme",
+"arquivo": "midia/novas/memes/meme_nerd_emoji.png",
+"dur": 1.0,
+"entrada": "sobe",
+"pos": "centro",
+"escala": 0.6
+},
+{
+"t": 537.66,
+"tipo": "video",
+"arquivo": "midia/graf/g48_relogio.mp4",
+"mudo": true,
+"dividir": false
+},
+{
+"t": 540.579,
+"tipo": "imagem",
+"arquivo": "midia/prints/p07b_figure.png",
+"movimento": "push"
+},
+{
+"t": 543.687,
+"tipo": "video",
+"arquivo": "midia/graf/g26_neo.mp4",
+"mudo": true,
+"inicio": 1.0,
+"dividir": false
+},
+{
+"t": 545.467,
+"tipo": "video",
+"arquivo": "midia/graf/g02b_lean_fundo.mp4",
+"mudo": true,
+"dividir": false
+},
+{
+"t": 548.175,
+"tipo": "video",
+"arquivo": "midia/detroit_bruto/markus.mp4",
+"inicio": 50,
+"mudo": true
+},
+{
+"t": 551.113,
+"tipo": "video",
+"arquivo": "midia/detroit_bruto/hank_cenas.mp4",
+"inicio": 107.0,
+"mudo": true
+},
+{
+"t": 555.196,
+"tipo": "video",
+"arquivo": "midia/graf/g05_pergunta_errada.mp4",
+"mudo": true,
+"dividir": false
+},
+{
+"t": 558.832,
+"tipo": "video",
+"arquivo": "midia/graf/g49_dormir.mp4",
+"mudo": true,
+"musica": "sai",
+"musica_som": "impacto",
+"dividir": false
+},
+{
+"t": 560.615,
+"tipo": "imagem",
+"arquivo": "midia/novas/artigos/artigo_mata_avianca_decisao_pagina1.png",
+"movimento": "punch",
+"zoom": 1.7,
+"foco": [
+0.5,
+0.6
+]
+},
+{
+"t": 565.66,
+"tipo": "video",
+"arquivo": "midia/graf/g02b_lean_fundo.mp4",
+"mudo": true,
+"dividir": false
+},
+{
+"t": 570.866,
+"tipo": "video",
+"arquivo": "midia/graf/g01b_terminal_pe_cinza.mp4",
+"mudo": true,
+"dividir": false
+},
+{
+"t": 574.261,
+"tipo": "video",
+"arquivo": "midia/graf/g43_maquina_confere.mp4",
+"mudo": true,
+"dividir": false
+},
+{
+"t": 577.123,
+"tipo": "video",
+"arquivo": "midia/detroit_bruto/hank_cenas.mp4",
+"inicio": 4,
+"mudo": true
+},
+{
+"t": 577.26,
+"tipo": "meme",
+"arquivo": "midia/novas/anime/anime_triste_1.png",
+"dur": 0.95,
+"entrada": "sobe",
+"pos": "esq",
+"escala": 0.55
+},
+{
+"t": 580.25,
+"tipo": "video",
+"arquivo": "midia/detroit_bruto/hank_cenas.mp4",
+"inicio": 55.0,
+"mudo": true
+},
+{
+"t": 585.952,
+"tipo": "video",
+"arquivo": "midia/detroit_bruto/cidade.mp4",
+"inicio": 92,
+"mudo": true
+},
+{
+"t": 590.03,
+"tipo": "video",
+"arquivo": "midia/graf/g50_hank.mp4",
+"mudo": true,
+"musica": "sai",
+"musica_som": "whoosh",
+"musica_dur": 2.6,
+"dividir": false
+},
+{
+"t": 593.562,
+"tipo": "imagem",
+"arquivo": "midia/prints/p17_regra.png",
+"movimento": "punch",
+"zoom": 1.7,
+"foco": [
+0.4,
+0.7
+]
+},
+{
+"t": 600.226,
+"tipo": "video",
+"arquivo": "midia/graf/g51_botao.mp4",
+"mudo": true,
+"dividir": false
+},
+{
+"t": 602.82,
+"tipo": "meme",
+"arquivo": "midia/novas/memes/meme_wojak_mascara.png",
+"dur": 1.0,
+"entrada": "sobe",
+"pos": "dir",
+"escala": 0.6
+},
+{
+"t": 603.021,
+"tipo": "video",
+"arquivo": "midia/detroit_bruto/markus.mp4",
+"inicio": 92,
+"mudo": true
+},
+{
+"t": 605.022,
+"tipo": "video",
+"arquivo": "midia/graf/g02b_lean_fundo.mp4",
+"mudo": true,
+"dividir": false
+},
+{
+"t": 608.04,
+"tipo": "video",
+"arquivo": "midia/graf/g52_quem_resolveu.mp4",
+"mudo": true,
+"musica": "sai",
+"musica_som": "impacto",
+"musica_dur": 2.2,
+"dividir": false
+},
+{
+"t": 613.44,
+"tipo": "video",
+"arquivo": "midia/graf/g53_posc.mp4",
+"mudo": true,
+"pausa": true,
+"dur": 5.0,
+"dividir": false
+}
+]
+}

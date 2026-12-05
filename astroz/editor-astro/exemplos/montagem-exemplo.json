@@ -1,0 +1,42 @@
+{
+  "config": {
+    "gancho": 24,
+    "musica": "musica_teste.wav",
+    "musica_db_abaixo": 14
+  },
+  "planos": [
+    {"t": 0, "tipo": "imagem", "arquivo": "midia_teste/01_pe_dois_olhos.png", "movimento": "zoom_out"},
+    {"em": "responde", "tipo": "imagem", "arquivo": "midia_teste/01_pe_dois_olhos.png", "movimento": "push", "foco": [0.4, 0.3]},
+    {"em": "confiança", "tipo": "imagem", "arquivo": "midia_teste/01_pe_dois_olhos.png", "movimento": "punch", "zoom": 2.3, "foco": [0.62, 0.27]},
+    {"em": "2", "tipo": "meme", "arquivo": "harold", "dur": 1.0},
+    {"em": "2026", "tipo": "imagem", "arquivo": "midia_teste/02_riemann.png", "movimento": "zoom_out", "zoom": 1.5},
+    {"em": "detalhe", "tipo": "imagem", "arquivo": "midia_teste/02_riemann.png", "movimento": "punch", "zoom": 1.9, "foco": [0.3, 0.55]},
+    {"em": "nenhum ser humano", "tipo": "palavra", "texto": "NENHUM HUMANO", "dur": 1.5},
+    {"em": "6 anos", "tipo": "video", "arquivo": "midia_teste/10_clip_android.mp4", "inicio": 1.0},
+    {"em": "2038", "tipo": "palavra", "texto": "2038", "cor": "#FF2D95", "dur": 1.2},
+    {"em": "bora", "tipo": "preto", "dur": 0.3},
+
+    {"em": "volta comigo", "tipo": "imagem", "arquivo": "midia_teste/03_gpt3.png", "movimento": "zoom_out"},
+    {"em": "ideia", "tipo": "imagem", "arquivo": "midia_teste/03_gpt3.png", "movimento": "push", "foco": [0.7, 0.7], "max": 3.5},
+    {"em": "escrevia", "tipo": "video", "arquivo": "midia_teste/11_clip_vertical.mp4", "inicio": 0.5},
+    {"em": "não sei", "tipo": "palavra", "texto": "\"NÃO SEI\"", "dur": 3.5, "fade": true, "fundo": "preto"},
+    {"em": "kevin", "tipo": "imagem", "arquivo": "midia_teste/04_conversa_lacker.png", "movimento": "pan_baixo", "ate": {"fim_frase": "existiam"}},
+    {"em": "inventou", "tipo": "meme", "arquivo": "roll_safe", "dur": 0.8, "fundo": "preto", "entrada": "encolhe"},
+    {"em": "não falou", "tipo": "imagem", "arquivo": "midia_teste/04_conversa_lacker.png", "movimento": "punch", "zoom": 1.5, "foco": [0.36, 0.91], "fundo": "blur", "escala": "cheia"},
+    {"em": "só inventou", "tipo": "meme", "arquivo": "pikachu", "som": "huh_gato"},
+
+    {"em": "30 de novembro", "tipo": "imagem", "arquivo": "midia_teste/05_chatgpt.png", "movimento": "zoom_out"},
+    {"em": "nasce", "tipo": "imagem", "arquivo": "midia_teste/05_chatgpt.png", "movimento": "punch", "zoom": 1.9, "foco": [0.3, 0.3], "dur": 1.0},
+    {"em": "um milhão", "tipo": "imagem", "arquivo": "midia_teste/06_post_vertical.png", "movimento": "push"},
+    {"em": "100 milhões", "tipo": "palavra", "texto": "100 MILHÕES", "dur": 1.5},
+    {"em": "para comparar", "tipo": "imagem", "arquivo": "midia_teste/09_grafico.png", "movimento": "push", "fundo": "preto"},
+    {"em": "instagram", "tipo": "imagem", "arquivo": "midia_teste/09_grafico.png", "movimento": "punch", "zoom": 2.6, "foco": [0.62, 0.72], "pixel": true, "dur": 1.0},
+    {"fim_frase": "errava feio", "tipo": "video", "arquivo": "midia_teste/11_clip_vertical.mp4", "inicio": 3.0, "mudo": false, "pausa": true, "dur": 1.6, "volume_db": -8},
+    {"em": "advogados", "tipo": "imagem", "arquivo": "midia_teste/07_advogados.png", "escala": 0.82},
+    {"em": "multados", "tipo": "imagem", "arquivo": "midia_teste/07_advogados.png", "movimento": "punch", "zoom": 2.0, "foco": [0.28, 0.32], "dur": 1.0},
+    {"em": "google", "tipo": "imagem", "arquivo": "midia_teste/08_bard.png", "movimento": "zoom_out"},
+    {"em": "100 bilhões", "tipo": "palavra", "texto": "US$ 100 BI", "dur": 1.8},
+    {"em": "erro numa", "tipo": "video", "arquivo": "midia_teste/10_clip_android.mp4", "inicio": 8.0, "movimento": "push", "escala": 0.8},
+    {"em": "mano", "ocorrencia": 2, "tipo": "meme", "arquivo": "this_is_fine", "dur": 1.2, "pausa": true}
+  ]
+}

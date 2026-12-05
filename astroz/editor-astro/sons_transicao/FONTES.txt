@@ -1,0 +1,7 @@
+Sons de transição (Mixkit, uso livre no YouTube; cópias de BancoYouTube/sons/mixkit)
+whoosh.mp3  = whoosh/cinematic-whoosh-fast-transition_1492
+swoosh.mp3  = whoosh/fast-whoosh-transition_1490
+riser.mp3   = whoosh/swirling-whoosh_1493
+impacto.mp3 = impact/cinematic-whoosh-deep-impact_1143
+tech.mp3    = transition/fast-sci-fi-transition-sweep_3114
+grave.mp3   = impact/quick-zoom-impact_772
