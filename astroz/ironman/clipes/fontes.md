@@ -18,9 +18,11 @@ Todos baixados do YouTube, vídeo inteiro, com o áudio original, só de canais 
 - Arquivo: 1080p30, H.264 + AAC, 1:17
 - Legenda em inglês: o vídeo não tem.
 
-## anthem-gameplay-oficial.mp4 — PENDENTE
+## anthem-our-world.mp4
 
-- Título: Anthem Official Gameplay Reveal (2017)
-- Canal: Anthem Game (@anthemgame), o canal oficial do Anthem da EA/BioWare
-- Link: https://www.youtube.com/watch?v=EL5GSfs9fi4
-- Ainda não foi baixado: o vídeo tem restrição de idade e o YouTube exige login. Não deu para ler os cookies do Chrome (erro "Failed to decrypt with DPAPI", por causa da criptografia app-bound do Chrome).
+- Título: Anthem Gameplay Features – Our World, My Story Trailer
+- Canal: Anthem Game (@anthemgame), o canal oficial do Anthem da EA/BioWare, publicado em 01/09/2018
+- Link: https://www.youtube.com/watch?v=lPBUlFOhFks
+- Arquivo: 1080p30, H.264 + AAC, 2:38
+- Legenda em inglês: anthem-our-world.en.vtt (legenda manual do vídeo, en-GB)
+- Entrou no lugar do "Anthem Official Gameplay Reveal (2017)", que tem restrição de idade e exige login, e por isso foi deixado de fora.
